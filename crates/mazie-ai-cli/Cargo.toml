@@ -1,0 +1,9 @@
+[package]
+name = "mazie-ai-cli"
+version = "0.1.0"
+edition = "2021"
+description = "Command-line report for the Mazie AI memory-safety checker draft"
+license = "MIT"
+
+[dependencies]
+mazie-ai-check = { path = "../mazie-ai-check" }
