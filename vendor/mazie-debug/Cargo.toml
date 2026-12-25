@@ -1,0 +1,9 @@
+[package]
+name = "mazie-debug"
+version = "0.1.0"
+edition = "2021"
+description = "Trace and inspect Mazie Math Runtime Mode operations"
+license = "MIT"
+
+[dependencies]
+mazie-runtime = { git = "https://github.com/aamazie/Mazie-Math-Runtime-Mode.git" }
