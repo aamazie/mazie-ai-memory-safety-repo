@@ -1,0 +1,14 @@
+[package]
+name = "mazie-ai-check"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic Mazie buffer probes with an advisory reviewer"
+license = "MIT"
+
+[dependencies]
+mazie-runtime = { git = "https://github.com/aamazie/Mazie-Math-Runtime-Mode.git" }
+# Vendored from https://github.com/aamazie/Mazie_Debugger at
+# f55d520fb00a71b81ae48e9aa7449155039993265c4c7f9eedca8f101312cc59
+# Cargo on this machine cannot use that repository as a git dependency,
+# because the repository uses Git's SHA-256 object format.
+mazie-debug = { path = "../../vendor/mazie-debug" }
