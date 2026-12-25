@@ -1,0 +1,7 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/mazie-ai-check",
+    "crates/mazie-ai-cli",
+    "vendor/mazie-debug",
+]
